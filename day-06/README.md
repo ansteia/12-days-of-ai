@@ -12,13 +12,15 @@ Today is **Day 6**. The optional Build Lab runs 3:00–6:00 PM ET, and **Day 6 L
 
 ## Snapshot 06 · Nurture: Which Link Do I Use?
 
+These are the **Snapshot 06 · Nurture v2** links. For every Snapshot link in one place, see [GoHighLevel Setup & All Snapshot Links](../ghl-snapshots.md). Need a GoHighLevel account? [Start your GoHighLevel account / free trial](https://www.gohighlevel.com/?fp_ref=aili).
+
 Import **only one** link, and **never import both** versions. Importing twice creates duplicates.
 
 | Where you are in GoHighLevel | Import this | Link |
 |---|---|---|
-| You **already loaded Day 5** (any version) | **Snapshot 06 · Nurture (Net New Only)**: adds only the Day 6 workflow and the 12d-day6-nurture tag | https://affiliates.gohighlevel.com/?fp_ref=aili&share=3SQWHq2lZjn2ZavtUCEq |
-| You **skipped Day 5** | Follow the Day 5 routing in the [Build Lab Guide](../guides/build-lab-guide.md) first, then load **Snapshot 06 · Nurture (Net New Only)** | https://affiliates.gohighlevel.com/?fp_ref=aili&share=3SQWHq2lZjn2ZavtUCEq |
-| You have **not loaded anything** yet | **Snapshot 06 · Nurture (Full)** only: Days 3–6, 74 assets | https://affiliates.gohighlevel.com/?fp_ref=aili&share=Q0vwZs93ZQrC1p81yZRe |
+| You **already loaded Day 5** (any version) | **Snapshot 06 · Nurture (Net New Only)**: adds only the Day 6 workflow and the 12d-day6-nurture tag | https://affiliates.gohighlevel.com/?fp_ref=aili&share=I8iQRT4OWp4nF424H11I |
+| You **skipped Day 5** | Follow the Day 5 routing in the [Build Lab Guide](../guides/build-lab-guide.md) first, then load **Snapshot 06 · Nurture (Net New Only)** | https://affiliates.gohighlevel.com/?fp_ref=aili&share=I8iQRT4OWp4nF424H11I |
+| You have **not loaded anything** yet | **Snapshot 06 · Nurture (Full)** only: Days 3–6, 74 assets | https://affiliates.gohighlevel.com/?fp_ref=aili&share=vB9NbBFb7r7liKLbT0BF |
 
 Already loaded Snapshot 06 · Nurture (either version)? **Don't import it again.**
 
@@ -113,3 +115,4 @@ Then cheer on two other builders!
 - Step-by-step catch-up for Days 1–5 and troubleshooting: [Build Lab Guide](../guides/build-lab-guide.md)
 - Today's skill: [Write Your Follow-Up Emails](../skills/07-write-your-follow-up-emails/SKILL.md)
 - New to GitHub? [GitHub Basics Lab Guide (optional)](../guides/github-basics-lab-guide.md)
+- All GoHighLevel Snapshot links and the GoHighLevel affiliate link: [GoHighLevel Setup & All Snapshot Links](../ghl-snapshots.md)

@@ -1,10 +1,10 @@
-# Prompts · Days 1–6
+# Prompts · Days 1–8
 
 Every prompt below is copied in full, exactly as it was shared with participants. Fill every [bracket] with your own details and keep every other sentence as written.
 
 **AI drafts, you decide.** Read what comes back, check every claim and number, and edit it in your own voice before anyone sees it.
 
-The day numbers here follow the challenge as it is running now: Friday, December 18 is **Day 6**, and the Sales Call & VSL session is **Day 5 · Session 2**.
+The day numbers here follow the challenge as it is running now: Friday, December 18 is **Day 6**, the Sales Call & VSL session is **Day 5 · Session 2**, Saturday, December 19 is **Day 7**, and Sunday, December 20 is **Day 8**.
 
 | Day | Prompt | File |
 |---|---|---|
@@ -34,6 +34,10 @@ The day numbers here follow the challenge as it is running now: Friday, December
 | Day 5 · Session 2 | Live Build 2 · Draft Your Video Sales Letter Script | [day-05-session-2-sales-call-and-vsl.md](day-05-session-2-sales-call-and-vsl.md) |
 | Day 6 | Live Build 1 · Five-Email Welcome Series | [day-06-email-nurture-engine.md](day-06-email-nurture-engine.md) |
 | Day 6 | Live Build 2 · Gentle Check-in Text (optional) | [day-06-email-nurture-engine.md](day-06-email-nurture-engine.md) |
+| Day 7 | Starter Prompt · Plan Your Live Event | [day-07-live-event-funnel.md](day-07-live-event-funnel.md) |
+| Day 8 | Live Build 1 · Starter Prompt (word for word) | [day-08-conversation-ai.md](day-08-conversation-ai.md) |
+| Day 8 | Live Build 2 · Bot Persona & Guardrails | [day-08-conversation-ai.md](day-08-conversation-ai.md) |
+| Day 8 | Prompt 2 · Accuracy & Voice Polish | [day-08-conversation-ai.md](day-08-conversation-ai.md) |
 
 ## Also in this folder
 
