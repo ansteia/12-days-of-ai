@@ -1,10 +1,10 @@
-# Prompts · Days 1–8
+# Prompts · Days 1–9
 
 Every prompt below is copied in full, exactly as it was shared with participants. Fill every [bracket] with your own details and keep every other sentence as written.
 
 **AI drafts, you decide.** Read what comes back, check every claim and number, and edit it in your own voice before anyone sees it.
 
-The day numbers here follow the challenge as it is running now: Friday, December 18 is **Day 6**, the Sales Call & VSL session is **Day 5 · Session 2**, Saturday, December 19 is **Day 7**, and Sunday, December 20 is **Day 8**.
+The day numbers here follow the challenge as it is running now: Friday, December 18 is **Day 6**, the Sales Call & VSL session is **Day 5 · Session 2**, Saturday, December 19 is **Day 7**, Sunday, December 20 is **Day 8**, and Monday, December 21 is **Day 9**.
 
 | Day | Prompt | File |
 |---|---|---|
@@ -38,6 +38,9 @@ The day numbers here follow the challenge as it is running now: Friday, December
 | Day 8 | Live Build 1 · Starter Prompt (word for word) | [day-08-conversation-ai.md](day-08-conversation-ai.md) |
 | Day 8 | Live Build 2 · Bot Persona & Guardrails | [day-08-conversation-ai.md](day-08-conversation-ai.md) |
 | Day 8 | Prompt 2 · Accuracy & Voice Polish | [day-08-conversation-ai.md](day-08-conversation-ai.md) |
+| Day 9 | Prompt 1 · Starter Prompt | [day-09-reviews-referrals-and-partners.md](day-09-reviews-referrals-and-partners.md) |
+| Day 9 | Prompt 2 · Friendly Review & Referral Ask Prompt | [day-09-reviews-referrals-and-partners.md](day-09-reviews-referrals-and-partners.md) |
+| Day 9 | Prompt 3 · Turn One Real Testimonial into a Social Proof Post | [day-09-reviews-referrals-and-partners.md](day-09-reviews-referrals-and-partners.md) |
 
 ## Also in this folder
 
